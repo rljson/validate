@@ -1,6 +1,6 @@
 {
   "name": "@rljson/validate",
-  "version": "0.0.17",
+  "version": "0.0.18",
   "description": "Validate rljson files",
   "homepage": "https://github.com/rljson/validate",
   "bugs": "https://github.com/rljson/validate/issues",
@@ -53,7 +53,7 @@
   "dependencies": {
     "@rljson/hash": "^0.0.22",
     "@rljson/json": "^0.0.23",
-    "@rljson/rljson": "^0.0.91"
+    "@rljson/rljson": "^0.0.92"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
