@@ -20,7 +20,7 @@
   ],
   "type": "module",
   "scripts": {
-    "build": "npx vite build && tsc && cp README* dist && mkdir dist/src && cp src/example.ts dist/src",
+    "build": "npx vite build && tsc && node scripts/copy-readme-to-dist.js",
     "test": "npx vitest run --coverage && npm run lint",
     "prebuild": "npm run test",
     "prepublishOnly": "npm run build && npm run test",

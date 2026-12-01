@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### The build runs on Windows
+
+- **`pnpm run build` copies with a node script:** the READMEs and
+  `src/example.ts` go into `dist` through `scripts/copy-readme-to-dist.js`
+  instead of `cp` and `mkdir`, which `cmd.exe`, pnpm's script shell there,
+  refuses. `dist` holds the same files as before.
+- **`@rljson/rljson` 0.0.92.**
+
 ### The rljson DNA 0.4.0: docs language first, no prompts hook
 
 - `@rljson/dna-rljson` 0.4.0, on dna-gg 2.0: the guides and templates of the
