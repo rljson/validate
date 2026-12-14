@@ -1,6 +1,6 @@
 {
   "name": "@rljson/validate",
-  "version": "0.0.19",
+  "version": "0.0.20",
   "description": "Validate rljson files",
   "homepage": "https://github.com/rljson/validate",
   "bugs": "https://github.com/rljson/validate/issues",
@@ -51,7 +51,7 @@
     "vitest-dom": "^0.1.1"
   },
   "dependencies": {
-    "@rljson/hash": "^0.0.22",
+    "@rljson/hash": "^0.0.23",
     "@rljson/json": "^0.0.23",
     "@rljson/rljson": "^0.0.92"
   },
