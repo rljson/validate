@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@rljson/hash':
-        specifier: ^0.0.22
-        version: 0.0.22
+        specifier: ^0.0.23
+        version: 0.0.23
       '@rljson/json':
         specifier: ^0.0.23
         version: 0.0.23
@@ -293,6 +293,10 @@ packages:
 
   '@rljson/hash@0.0.22':
     resolution: {integrity: sha512-TP9TPKeE4ksyRy4q7EUOyETLrqH9Vbk7PzT8nCosDV6d8p+17TwPlL2tPqDqchBzSvKy8cRB9az7oZ27L6i9kg==}
+    engines: {node: '>=22.14.0'}
+
+  '@rljson/hash@0.0.23':
+    resolution: {integrity: sha512-Tnwa0bDeF1kHp4p8fg3yLnltSPPa1EOS/zNuVB9AN8VD+zrUszFXILDzoekPNZtJpiiYKS2fpZ/PpuaGoIcZWQ==}
     engines: {node: '>=22.14.0'}
 
   '@rljson/json@0.0.23':
@@ -2024,6 +2028,10 @@ snapshots:
       '@ggdna/dna-translate': 0.6.0
 
   '@rljson/hash@0.0.22':
+    dependencies:
+      '@rljson/json': 0.0.23
+
+  '@rljson/hash@0.0.23':
     dependencies:
       '@rljson/json': 0.0.23
 
